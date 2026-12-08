@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Meme Coin Tools</title>
+<meta name="claude:search" content="A public guide listing the free data sources and tools used to build a home-made Solana meme coin tracker, with what each one does, what it costs and a link to each. Dark instrument-style page with a list of tool cards and an honest results panel. Similar to a resource list or awesome list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, honest, first person - a self-taught builder showing his kit.
+   IDEA: an instrument panel - each free source is a gauge on the panel.
+   PICTURE: a live-looking signal strip of coins being born, drawn in SVG.
+   COLOUR and TYPE: aluminium ground, black ink, one orange pointer; Geist.
+   LAYOUT: title + strip first, then the tool list, results, rules, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#101112,#ecedef);--dim:light-dark(#5b6068,#9aa0a8);--line:light-dark(#d2d4d8,#2c2f34);--hot:#ff4f00;--good:light-dark(#0d7a43,#3ecf8e);--bad:light-dark(#b3261e,#ff6b6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+.dim{color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
+.hero h1{font-size:clamp(32px,5vw,52px)}
+.hero p{max-width:60ch;margin:16px 0 0;font-size:17px}
+.by{margin-top:18px;font-size:14px}
+.fig{position:relative;min-height:300px;background:#0b0c0d;border-radius:14px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>The free tools I use to track Solana meme coins</h1>
+    <p>I'm building my own meme coin tracker at home, with AI as my coding partner. Everything it runs on is free. Here is every data source, what it gives you, and where to get it, so you can build your own.</p>
+    <p class="by dim">By Lindsey &middot; Chillipops &middot; Doncaster, UK &middot; Pretend (paper) trading only - no real money</p>
+  </div>
+  <div class="fig" aria-label="Drawing of new coins appearing on a live feed"><svg id="strip"></svg></div>
+</div></header>
+
+<style>
+.tools{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:22px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.t h3{margin:0;font-size:20px;font-weight:500}
+.t p{margin:0}
+.cost{font-size:14px;color:var(--good);font-weight:500}
+.use{font-size:14px}
+.go{margin-top:auto;padding-top:8px}
+.go a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--hot);color:#fff;text-decoration:none;font-weight:500}
+.go a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h2{font-size:32px}
+</style>
+<section class="band"><div class="wrap">
+  <h2>The data sources</h2>
+  <p class="dim">All have a free option. Click a button to open the site.</p>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<style>
+.res{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:20px}
+.n{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.n b{display:block;font-size:clamp(28px,4vw,40px);font-weight:500;line-height:1.1;white-space:nowrap}
+.neg{color:var(--bad)}
+.note{max-width:70ch}
+</style>
+<section class="band"><div class="wrap">
+  <h2>My honest results so far</h2>
+  <p class="note">My first strategy copies a pretend 0.5 SOL trade whenever 3 of the wallets I watch buy the same coin. It isn't making money yet - and I'd rather show you that than pretend. The data is telling me the problem is which coins it buys, not when it sells.</p>
+  <div class="res">
+    <div class="n"><span class="dim">Pretend trades</span><b>1,489</b></div>
+    <div class="n"><span class="dim">Result</span><b class="neg">&minus;87.7 SOL</b></div>
+    <div class="n"><span class="dim">Return</span><b class="neg">&minus;11.8%</b></div>
+    <div class="n"><span class="dim">Winning trades</span><b>21%</b></div>
+  </div>
+  <p class="dim" style="font-size:14px">Figures as of 8 December 2026. Pretend trades only - no real money used.</p>
+</div></section>
+
+<style>
+.rules{margin:16px 0 0;padding-left:1.2em;max-width:70ch}
+.rules li{margin:6px 0}
+footer{border-top:1px solid var(--line);font-size:14px}
+</style>
+<section class="band"><div class="wrap">
+  <h2>My rules while I learn</h2>
+  <ul class="rules">
+    <li>Alerts and pretend trades only. No real money until the numbers prove it works.</li>
+    <li>Scam-check every coin before even a pretend buy.</li>
+    <li>Keep everything free until it earns.</li>
+    <li>Show the losses as well as the wins.</li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap dim">
+  This is not financial advice - it's a record of what I'm learning. Meme coins are very high risk and most go to zero.
+  Free plans and limits can change; check each site for the latest. &middot; Made by Lindsey (Chillipops).
+</div></footer>
+
+<script>
+{
+const T=[
+ ["PumpPortal","Tells you the moment every new pump.fun coin is born - name, creator and first buy.","Free live feed (no key needed). Live wallet-trade streams need a small paid top-up.","My coin-birth watcher","https://pumpportal.fun"],
+ ["DexScreener","Prices, value, buyers and sellers for almost any coin, plus which coins paid for promotion.","Free, no sign-up for the data I use.","Price logger and my control panel","https://dexscreener.com"],
+ ["RugCheck","Scores how risky a coin is - a quick scam check before you go near it.","Free.","Scam check before every pretend buy","https://rugcheck.xyz"],
+ ["Helius","Live feed of the wallets I watch, so I see their trades as they happen.","Free plan: 1,000,000 credits a month.","My wallet tracker","https://www.helius.dev"],
+ ["Solana public server","Look up any wallet's history straight from the blockchain. Slow, but costs nothing.","Free, no sign-up.","Catch-up checks on wallets","https://solana.com"],
+ ["Solana Tracker","Data on who bought new coins first - useful for spotting possible insiders.","Free plan (I paid a small one-off verification fee).","My insider finder","https://www.solanatracker.io"],
+ ["GMGN","Ready-made wallet tracking and alerts - good for testing an idea before building it.","Free to use.","Tested my strategy here first","https://gmgn.ai"],
+ ["Solscan","Look up any wallet, coin or trade on Solana.","Free.","Links in my alerts","https://solscan.io"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('tools').innerHTML=T.map(([n,w,c,u,l])=>`<article class="t"><h3>${esc(n)}</h3><p>${esc(w)}</p><p class="cost">${esc(c)}</p><p class="use dim">How I use it: ${esc(u)}</p><div class="go"><a href="${esc(l)}" target="_blank" rel="noopener">Open ${esc(n)}</a></div></article>`).join('');
+
+const s=document.getElementById('strip');
+const names=["MOON","PEPE2","CATZ","BONKY","WAGMI","DOGE9","FROG","SOLCAT","ZOOM","GEM","HYPE","LUNA7"];
+let dots=[];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+ const lanes=W<520?4:6,lh=H/(lanes+1);
+ let g='';
+ for(let i=1;i<=lanes;i++)g+=`<line x1="0" x2="${W}" y1="${i*lh}" y2="${i*lh}" stroke="#2a2d31" stroke-width="1"/>`;
+ g+=`<line x1="${W*0.78}" x2="${W*0.78}" y1="10" y2="${H-10}" stroke="#ff4f00" stroke-width="2"/>`;
+ g+=`<text x="${W*0.78-8}" y="24" fill="#ff4f00" font-size="12" text-anchor="end" font-family="Geist,sans-serif">born now</text>`;
+ dots.forEach(d=>{const x=d.x*W,y=d.l*lh;g+=`<circle cx="${x}" cy="${y}" r="5" fill="${d.x>0.78?'#ff4f00':'#9aa0a8'}"/>`;if(W>=420)g+=`<text x="${x+9}" y="${y-8}" fill="#ecedef" font-size="12" font-family="Geist,sans-serif">${d.n}</text>`});
+ s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const lanesNow=()=>s.clientWidth<520?4:6;
+for(let i=0;i<9;i++)dots.push({x:Math.random()*0.75,l:1+Math.floor(Math.random()*lanesNow()),n:names[i%names.length]});
+draw();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let k=9;setInterval(()=>{dots.forEach(d=>d.x+=0.012);dots=dots.filter(d=>d.x<1.05);if(Math.random()<0.25){dots.push({x:0,l:1+Math.floor(Math.random()*lanesNow()),n:names[k++%names.length]})}draw()},120);
+}
+}
+</script>
+</body>
+</html>
