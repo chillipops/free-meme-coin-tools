@@ -15,6 +15,8 @@ Open `index.html` in a browser for the full page with links.
 | GMGN | Ready-made wallet tracking and alerts | Free | https://gmgn.ai |
 | Solscan | Look up any wallet, coin or trade | Free | https://solscan.io |
 
-Pretend (paper) trading only. Not financial advice. Free plans and limits can change - check each site.
+**Disclaimer:** For information and education only. This is not financial advice and should not be taken as a substitute for advice from a qualified, regulated financial adviser. I am not a financial adviser, and nothing here is a recommendation to buy or sell anything. Meme coins are extremely high risk and most go to zero - do your own research and never risk money you can't afford to lose.
+
+My results shown are from pretend (paper) trading. Free plans and limits can change - check each site.
 
 Made by Lindsey (Chillipops), Doncaster, UK.
